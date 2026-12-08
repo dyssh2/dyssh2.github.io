@@ -271,6 +271,7 @@ section{
 <a href="ant.html">Антикоррупционная политика</a>
 <a href="vak.html">Гражданам</a>
 <a href="summer-camp.html">Летний лагерь 2026</a>
+<a href="antidoping.html">Антидопинг</a>
 <a href="politikapersdan.html">Политика персональных данных</a>
 </nav>
 
@@ -310,6 +311,53 @@ section{
 </div>
 
 <a href="https://43.pfdo.ru/app/navigator?organization_id=27715&organization_name=МБУ СШ № 2" target="_blank">
+<img src="https://pfdo.ru/img/logo.38159667.png" style="max-width:420px;width:100%;" alt="ПФДО">
+</a>
+
+<h1 style="margin-top:40px;">Спортивная школа №2 на карте</h1>
+
+<div class="map">
+<script async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A8d944f0a2f3516647b9cb649de25ae608f9d4a53e65f00c311967ae9e4d8ca6e&width=100%&height=500&lang=ru_RU&scroll=true"></script>
+</div>
+
+</section>
+</div>
+
+<footer>
+© МБУ ДО СШ №2 города Кирова<br>
+
+<button onclick="toggleVision()" id="visionBtn">
+Версия для слабовидящих
+</button>
+
+</footer>
+
+</div>
+
+<script>
+function toggleVision(){
+    document.body.classList.toggle("lowvision");
+
+    let btn=document.getElementById("visionBtn");
+
+    if(document.body.classList.contains("lowvision")){
+        btn.innerText="Обычная версия";
+        localStorage.setItem("vision","on");
+    }else{
+        btn.innerText="Версия для слабовидящих";
+        localStorage.setItem("vision","off");
+    }
+}
+
+if(localStorage.getItem("vision")==="on"){
+    document.body.classList.add("lowvision");
+    document.getElementById("visionBtn").innerText="Обычная версия";
+}
+</script>
+
+</body>
+</html>
+
 <img src="https://pfdo.ru/img/logo.38159667.png" style="max-width:420px;width:100%;" alt="ПФДО">
 </a>
 
