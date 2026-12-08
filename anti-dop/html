@@ -1,1 +1,752 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Антидопинг — МБУ ДО СШ №2 города Кирова</title>
+<link rel="icon" href="pic/Icon.ico">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background:url("pic/ff1.jpg") center/cover fixed;
+    color:#222;
+    line-height:1.6;
+}
+
+.wrapper{
+    max-width:1300px;
+    margin:auto;
+    background:rgba(255,255,255,0.95);
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(90deg,#1e3c72,#2a5298);
+    color:white;
+    padding:20px;
+}
+
+.header-box{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+    text-align:center;
+}
+
+.header-box img{
+    max-width:240px;
+    width:100%;
+    height:auto;
+    border-radius:8px;
+}
+
+.header-text p:first-child{
+    font-size:18px;
+}
+
+.header-text p:last-child{
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* MAIN */
+.main{
+    display:flex;
+    flex:1;
+}
+
+/* MENU */
+nav{
+    width:260px;
+    background:#f2f5fa;
+    padding:20px;
+    border-right:1px solid #ddd;
+}
+
+nav a{
+    display:block;
+    padding:12px;
+    margin-bottom:8px;
+    text-decoration:none;
+    color:#1e3c72;
+    border-radius:6px;
+    transition:0.2s;
+    font-weight:bold;
+}
+
+nav a:hover{
+    background:#1e3c72;
+    color:white;
+}
+
+nav a.active{
+    background:#1e3c72;
+    color:white;
+}
+
+/* CONTENT */
+section{
+    flex:1;
+    padding:35px;
+}
+
+h1{
+    font-size:32px;
+    margin-bottom:25px;
+    color:#1e3c72;
+}
+
+h2{
+    font-size:24px;
+    margin:30px 0 15px;
+    color:#1e3c72;
+    border-left:4px solid #2a5298;
+    padding-left:12px;
+}
+
+h3{
+    font-size:19px;
+    margin:20px 0 10px;
+    color:#2a5298;
+}
+
+.info p{
+    margin-bottom:14px;
+    font-size:17px;
+}
+
+.info ul, .info ol{
+    margin:10px 0 15px 25px;
+    font-size:17px;
+}
+
+.info ul li, .info ol li{
+    margin-bottom:8px;
+}
+
+/* БЛОК-ПРЕДУПРЕЖДЕНИЕ */
+.alert-box{
+    background:#fff4e5;
+    border-left:5px solid #e67e22;
+    padding:18px 22px;
+    border-radius:8px;
+    margin:20px 0;
+    font-size:17px;
+}
+
+.alert-box strong{
+    color:#c0392b;
+}
+
+/* ИНФО-БЛОК */
+.info-box{
+    background:#eaf3ff;
+    border-left:5px solid #1e3c72;
+    padding:18px 22px;
+    border-radius:8px;
+    margin:20px 0;
+    font-size:17px;
+}
+
+/* СЕТКА КАРТОЧЕК ЗАПРЕЩЁННЫХ ВЕЩЕСТВ */
+.substances{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+    gap:18px;
+    margin:20px 0 30px;
+}
+
+.substance-card{
+    background:#f8fafd;
+    border:1px solid #d6e0f0;
+    border-radius:10px;
+    padding:18px;
+    transition:0.25s;
+}
+
+.substance-card:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(30,60,114,0.15);
+    border-color:#2a5298;
+}
+
+.substance-card h4{
+    color:#1e3c72;
+    font-size:18px;
+    margin-bottom:8px;
+}
+
+.substance-card p{
+    font-size:15px;
+    color:#444;
+}
+
+/* СПИСОК ССЫЛОК */
+.links-list{
+    list-style:none;
+    margin:15px 0;
+    padding:0;
+}
+
+.links-list li{
+    margin-bottom:12px;
+}
+
+.links-list a{
+    display:block;
+    background:#f2f5fa;
+    border:1px solid #d6e0f0;
+    padding:14px 18px;
+    border-radius:8px;
+    text-decoration:none;
+    color:#1e3c72;
+    font-weight:bold;
+    transition:0.2s;
+}
+
+.links-list a:hover{
+    background:#1e3c72;
+    color:white;
+    border-color:#1e3c72;
+}
+
+.links-list a span{
+    display:block;
+    font-weight:normal;
+    font-size:14px;
+    margin-top:4px;
+    opacity:0.8;
+}
+
+/* ТАБЛИЦА ОТВЕТСТВЕННОСТИ */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin:20px 0;
+    font-size:16px;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+    border-radius:8px;
+    overflow:hidden;
+}
+
+table th, table td{
+    padding:12px 15px;
+    text-align:left;
+    border-bottom:1px solid #e6eaf2;
+}
+
+table th{
+    background:#1e3c72;
+    color:white;
+    font-weight:bold;
+}
+
+table tr:hover td{
+    background:#f8fafd;
+}
+
+/* ГОРЯЧАЯ ЛИНИЯ */
+.hotline{
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    color:white;
+    padding:25px 30px;
+    border-radius:12px;
+    margin:30px 0;
+    text-align:center;
+}
+
+.hotline h3{
+    color:white;
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+.hotline p{
+    font-size:17px;
+    margin-bottom:8px;
+}
+
+.hotline a{
+    color:#ffd966;
+    font-size:24px;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+.hotline a:hover{
+    text-decoration:underline;
+}
+
+/* FOOTER */
+footer{
+    background:#f2f5fa;
+    text-align:center;
+    padding:25px;
+    font-size:15px;
+}
+
+footer button{
+    margin-top:15px;
+    padding:12px 20px;
+    border:none;
+    border-radius:6px;
+    background:#1e3c72;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+footer button:hover{
+    background:#16315c;
+}
+
+/* LOWVISION */
+body.lowvision{
+    background:white !important;
+    color:black !important;
+    font-size:22px;
+    line-height:2;
+}
+
+body.lowvision .wrapper{
+    background:white;
+}
+
+body.lowvision header{
+    background:black;
+    color:white;
+}
+
+body.lowvision nav{
+    background:white;
+    border-right:3px solid black;
+}
+
+body.lowvision nav a{
+    color:black;
+    font-size:22px;
+}
+
+body.lowvision nav a:hover,
+body.lowvision nav a.active{
+    background:black;
+    color:white;
+}
+
+body.lowvision h1,
+body.lowvision h2,
+body.lowvision h3{
+    color:black;
+    border-color:black;
+}
+
+body.lowvision .info p,
+body.lowvision .info ul,
+body.lowvision .info ol{
+    font-size:24px;
+}
+
+body.lowvision .alert-box,
+body.lowvision .info-box,
+body.lowvision .substance-card,
+body.lowvision .hotline{
+    background:white;
+    color:black;
+    border:3px solid black;
+}
+
+body.lowvision .hotline{
+    background:black;
+    color:white;
+}
+
+body.lowvision .hotline a{
+    color:#ffd966;
+}
+
+body.lowvision table th{
+    background:black;
+}
+
+body.lowvision table td{
+    border-color:black;
+}
+
+body.lowvision .links-list a{
+    background:white;
+    color:black;
+    border:3px solid black;
+}
+
+body.lowvision img{
+    filter:grayscale(100%);
+}
+
+body.lowvision footer{
+    background:white;
+    border-top:3px solid black;
+}
+
+body.lowvision footer button{
+    background:black;
+    color:white;
+}
+
+/* MOBILE */
+@media(max-width:900px){
+
+.main{
+    flex-direction:column;
+}
+
+nav{
+    width:100%;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+nav a{
+    margin:5px;
+}
+
+section{
+    padding:20px;
+}
+
+.header-text p:last-child{
+    font-size:22px;
+}
+
+h1{
+    font-size:26px;
+}
+
+h2{
+    font-size:20px;
+}
+
+table{
+    font-size:14px;
+}
+
+table th, table td{
+    padding:8px 10px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+<header>
+<div class="header-box">
+
+<img src="pic/90kirov.jpg" alt="90 лет Кировская область">
+
+<div class="header-text">
+<p>Муниципальное бюджетное учреждение дополнительного образования</p>
+<p>«Спортивная школа №2» города Кирова</p>
+</div>
+
+</div>
+</header>
+
+<div class="main">
+
+<nav>
+<a href="index.html">Сведения</a>
+<a href="news.html">Новости</a>
+<a href="sost.html">Состав</a>
+<a href="doc.html">Документы</a>
+<a href="obr.html">Виды спорта</a>
+<a href="osn.html">Оснащенность</a>
+<a href="std.html">Стенд</a>
+<a href="ant.html">Антикоррупционная политика</a>
+<a href="vak.html">Гражданам</a>
+<a href="summer-camp.html">Летний лагерь 2026</a>
+<a href="antidoping.html" class="active">Антидопинг</a>
+<a href="politikapersdan.html">Политика персональных данных</a>
+</nav>
+
+<section>
+
+<h1>Антидопинговая деятельность</h1>
+
+<div class="info">
+
+<p>МБУ ДО «СШ №2» города Кирова ведёт активную работу по профилактике допинга в спорте и формированию у спортсменов установки на чистый, справедливый и безопасный спорт. Мы придерживаемся требований <strong>Всемирного антидопингового кодекса (WADA)</strong> и законодательства Российской Федерации в области спорта.</p>
+
+<div class="alert-box">
+<strong>⚠ Важно!</strong> Применение допинга не только наносит серьёзный вред здоровью спортсмена, но и влечёт за собой дисквалификацию, лишение медалей, призовых мест и репутации. Незнание правил не освобождает от ответственности.
+</div>
+
+<h2>Что такое допинг?</h2>
+
+<p><strong>Допинг</strong> — это применение запрещённых веществ и методов с целью искусственного повышения спортивных результатов. Использование допинга противоречит принципам честной игры, представляет угрозу здоровью спортсмена и преследуется по закону.</p>
+
+<h2>Классы запрещённых веществ и методов</h2>
+
+<p>Согласно Запрещённому списку WADA, к допингу относятся следующие группы веществ и методов:</p>
+
+<div class="substances">
+
+<div class="substance-card">
+<h4>S0 — Неодобренные вещества</h4>
+<p>Фармакологические вещества, не одобренные для применения у человека.</p>
+</div>
+
+<div class="substance-card">
+<h4>S1 — Анаболические агенты</h4>
+<p>Анаболические андрогенные стероиды и другие анаболические вещества.</p>
+</div>
+
+<div class="substance-card">
+<h4>S2 — Пептидные гормоны</h4>
+<p>Факторы роста, факторы, модулирующие метаболизм, и другие пептидные гормоны.</p>
+</div>
+
+<div class="substance-card">
+<h4>S3 — Бета-2 агонисты</h4>
+<p>Селективные и неселективные агонисты бета-2-рецепторов.</p>
+</div>
+
+<div class="substance-card">
+<h4>S4 — Модуляторы гормонов</h4>
+<p>Антиэстрогены, модуляторы метаболической функции и др.</p>
+</div>
+
+<div class="substance-card">
+<h4>S5 — Диуретики и маскирующие агенты</h4>
+<p>Вещества, используемые для сокрытия применения других запрещённых препаратов.</p>
+</div>
+
+<div class="substance-card">
+<h4>S6 — Стимуляторы</h4>
+<p>Психостимуляторы, симпатомиметики и другие вещества, возбуждающие ЦНС.</p>
+</div>
+
+<div class="substance-card">
+<h4>S7 — Наркотики</h4>
+<p>Морфин, фентанил, метадон и другие наркотические анальгетики.</p>
+</div>
+
+<div class="substance-card">
+<h4>S8 — Каннабиноиды</h4>
+<p>ТГК и другие вещества каннабиса (естественные и синтетические).</p>
+</div>
+
+<div class="substance-card">
+<h4>S9 — Глюкокортикоиды</h4>
+<p>Противовоспалительные гормональные препараты.</p>
+</div>
+
+<div class="substance-card">
+<h4>M1–M3 — Запрещённые методы</h4>
+<p>Манипуляции с кровью, химическая и физическая манипуляция, генный допинг.</p>
+</div>
+
+<div class="substance-card">
+<h4>P1 — Запрещённые вещества на соревнованиях</h4>
+<p>Бета-блокаторы, стимуляторы и др. — запрещены только в соревновательный период.</p>
+</div>
+
+</div>
+
+<h2>Принципы антидопинговой политики</h2>
+
+<div class="info-box">
+Наша школа придерживается следующих принципов:
+<ul>
+<li><strong>Нулевая толерантность</strong> к использованию допинга спортсменами и сотрудниками.</li>
+<li><strong>Обязательное информирование</strong> спортсменов и их родителей о правилах и рисках.</li>
+<li><strong>Регулярное обучение</strong> тренеров и специалистов антидопинговой грамотности.</li>
+<li><strong>Сотрудничество</strong> с РУСАДА и общероссийскими спортивными федерациями.</li>
+<li><strong>Конфиденциальность</strong> при проведении допинг-контроля и расследований.</li>
+</ul>
+</div>
+
+<h2>Ответственность за нарушение антидопинговых правил</h2>
+
+<p>В соответствии со статьёй <strong>27.1 Федерального закона № 329-ФЗ «О физической культуре и спорте в РФ»</strong> и Уголовным кодексом РФ, за нарушение антидопинговых правил предусмотрена ответственность:</p>
+
+<table>
+<thead>
+<tr>
+<th>Вид нарушения</th>
+<th>Ответственность</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Применение допинга спортсменом</td>
+<td>Дисквалификация от 2 до 4 лет, лишение медалей, результатов, призовых</td>
+</tr>
+<tr>
+<td>Склонение спортсмена к применению допинга</td>
+<td>Штраф до 300 000 ₽ или лишение свободы до 3 лет (ст. 230.2 УК РФ)</td>
+</tr>
+<tr>
+<td>Подмена или фальсификация проб</td>
+<td>Штраф и лишение свободы до 4 лет (ст. 230.1 УК РФ)</td>
+</tr>
+<tr>
+<td>Нарушение правил тренером, врачом</td>
+<td>Дисквалификация, увольнение, уголовная ответственность</td>
+</tr>
+</tbody>
+</table>
+
+<h2>Права и обязанности спортсмена</h2>
+
+<h3>Спортсмен обязан:</h3>
+<ul>
+<li>Знать и соблюдать Запрещённый список WADA.</li>
+<li>Сообщать о месте своего нахождения для внесоревновательного тестирования.</li>
+<li>Предоставлять пробы по первому требованию допинг-офицера.</li>
+<li>Информировать медицинский персонал о своём статусе спортсмена.</li>
+<li>Получать терапевтическое исключение (ТИ) при необходимости применения запрещённых веществ по медицинским показаниям.</li>
+</ul>
+
+<h3>Спортсмен имеет право:</h3>
+<ul>
+<li>Сопровождение представителем при допинг-контроле.</li>
+<li>Получать информацию о процедуре тестирования.</li>
+<li>Подавать апелляцию на результаты допинг-пробы (анализ пробы «Б»).</li>
+<li>Запрашивать терапевтическое исключение по медицинским показаниям.</li>
+</ul>
+
+<h2>Профилактика допинга в школе</h2>
+
+<p>В МБУ ДО «СШ №2» проводятся следующие мероприятия:</p>
+
+<ul>
+<li>Ежегодные лекции и семинары для спортсменов и тренеров совместно со специалистами РУСАДА.</li>
+<li>Информирование через стенды, сайт школы и социальные сети.</li>
+<li>Распространение памяток о запрещённых веществах и методах.</li>
+<li>Обучение правилам терапевтического использования (ТИ).</li>
+<li>Контроль за приёмом лекарственных препаратов спортсменами.</li>
+<li>Разъяснительная работа с родителями несовершеннолетних спортсменов.</li>
+</ul>
+
+<h2>Полезные ресурсы</h2>
+
+<ul class="links-list">
+<li>
+<a href="https://rusada.ru" target="_blank">
+РУСАДА — Российское антидопинговое агентство
+<span>Официальный сайт организации, отвечающей за антидопинговую деятельность в России</span>
+</a>
+</li>
+<li>
+<a href="https://wada-main-prod.s3.amazonaws.com" target="_blank">
+WADA — Всемирное антидопинговое агентство
+<span>Международная организация, устанавливающая единые антидопинговые правила</span>
+</a>
+</li>
+<li>
+<a href="https://rusada.ru/zapreshhennyj-spisok/" target="_blank">
+Запрещённый список WADA
+<span>Актуальный перечень запрещённых веществ и методов в спорте</span>
+</a>
+</li>
+<li>
+<a href="https://rusada.ru/terapevticheskoe-isklyuchenie/" target="_blank">
+Терапевтическое использование (ТИ)
+<span>Порядок получения разрешения на применение запрещённых веществ по медицинским показаниям</span>
+</a>
+</li>
+<li>
+<a href="https://minsport.gov.ru" target="_blank">
+Министерство спорта Российской Федерации
+<span>Официальный сайт Минспорта России</span>
+</a>
+</li>
+</ul>
+
+<div class="hotline">
+<h3>📞 Сообщить о нарушении антидопинговых правил</h3>
+<p>Анонимная горячая линия РУСАДА:</p>
+<a href="tel:+78007754567">8 (800) 775-45-67</a>
+<p style="margin-top:10px;font-size:15px;">Звонки бесплатны по всей России. Конфиденциальность гарантируется.</p>
+</div>
+
+<h2>Документы</h2>
+
+<ul class="links-list">
+<li>
+<a href="doc/antidoping-politika.pdf" target="_blank">
+Антидопинговая политика МБУ ДО «СШ №2»
+<span>Локальный нормативный документ школы</span>
+</a>
+</li>
+<li>
+<a href="doc/plan-antidoping.pdf" target="_blank">
+План антидопинговых мероприятий на 2026 год
+<span>Перечень мероприятий по профилактике допинга</span>
+</a>
+</li>
+<li>
+<a href="doc/pamyatka-sportsmen.pdf" target="_blank">
+Памятка спортсмена
+<span>Краткая информация об обязанностях и правах спортсмена</span>
+</a>
+</li>
+</ul>
+
+</div>
+
+</section>
+</div>
+
+<footer>
+© МБУ ДО СШ №2 города Кирова<br>
+
+<button onclick="toggleVision()" id="visionBtn">
+Версия для слабовидящих
+</button>
+
+</footer>
+
+</div>
+
+<script>
+function toggleVision(){
+    document.body.classList.toggle("lowvision");
+
+    let btn=document.getElementById("visionBtn");
+
+    if(document.body.classList.contains("lowvision")){
+        btn.innerText="Обычная версия";
+        localStorage.setItem("vision","on");
+    }else{
+        btn.innerText="Версия для слабовидящих";
+        localStorage.setItem("vision","off");
+    }
+}
+
+if(localStorage.getItem("vision")==="on"){
+    document.body.classList.add("lowvision");
+    document.getElementById("visionBtn").innerText="Обычная версия";
+}
+</script>
+
+</body>
+</html>
 
