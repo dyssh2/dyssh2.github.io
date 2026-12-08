@@ -1,357 +1,357 @@
-1 <!DOCTYPE html>
-2 <html lang="ru">
-3 <head>
-4 <meta charset="UTF-8">
-5 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-6 <title>МБУ ДО СШ №2 города Кирова</title>
-7 <link rel="icon" href="pic/Icon.ico">
-8
-9 <style>
-10 *{
-11 margin:0;
-12 padding:0;
-13 box-sizing:border-box;
-14 }
-15
-16 body{
-17 font-family: Arial, sans-serif;
-18 background:url("pic/ff1.jpg") center/cover fixed;
-19 color:#222;
-20 line-height:1.6;
-21 }
-22
-23 .wrapper{
-24 max-width:1300px;
-25 margin:auto;
-26 background:rgba(255,255,255,0.95);
-27 min-height:100vh;
-28 display:flex;
-29 flex-direction:column;
-30 }
-31
-32 /* HEADER */
-33 header{
-34 background:linear-gradient(90deg,#1e3c72,#2a5298);
-35 color:white;
-36 padding:20px;
-37 }
-38
-39 .header-box{
-40 display:flex;
-41 align-items:center;
-42 justify-content:center;
-43 gap:25px;
-44 flex-wrap:wrap;
-45 text-align:center;
-46 }
-47
-48 .header-box img{
-49 max-width:240px;
-50 width:100%;
-51 height:auto;
-52 border-radius:8px;
-53 }
-54
-55 .header-text p:first-child{
-56 font-size:18px;
-57 }
-58
-59 .header-text p:last-child{
-60 font-size:28px;
-61 font-weight:bold;
-62 }
-63
-64 /* MAIN */
-65 .main{
-66 display:flex;
-67 flex:1;
-68 }
-69
-70 /* MENU */
-71 nav{
-72 width:260px;
-73 background:#f2f5fa;
-74 padding:20px;
-75 border-right:1px solid #ddd;
-76 }
-77
-78 nav a{
-79 display:block;
-80 padding:12px;
-81 margin-bottom:8px;
-82 text-decoration:none;
-83 color:#1e3c72;
-84 border-radius:6px;
-85 transition:0.2s;
-86 font-weight:bold;
-87 }
-88
-89 nav a:hover{
-90 background:#1e3c72;
-91 color:white;
-92 }
-93
-94 /* CONTENT */
-95 section{
-96 flex:1;
-97 padding:35px;
-98 }
-99
-100 h1{
-101 font-size:32px;
-102 margin-bottom:25px;
-103 color:#1e3c72;
-104 }
-105
-106 .info p{
-107 margin-bottom:14px;
-108 font-size:17px;
-109 }
-110
-111 .contacts{
-112 margin-top:15px;
-113 padding-left:20px;
-114 }
-115
-116 .contacts p{
-117 margin-bottom:8px;
-118 }
-119
-120 .social{
-121 margin:30px 0;
-122 }
-123
-124 .social img{
-125 height:50px;
-126 }
-127
-128 .map{
-129 margin-top:30px;
-130 overflow:hidden;
-131 border-radius:10px;
-132 box-shadow:0 8px 20px rgba(0,0,0,0.15);
-133 }
-134
-135 /* FOOTER */
-136 footer{
-137 background:#f2f5fa;
-138 text-align:center;
-139 padding:25px;
-140 font-size:15px;
-141 }
-142
-143 footer button{
-144 margin-top:15px;
-145 padding:12px 20px;
-146 border:none;
-147 border-radius:6px;
-148 background:#1e3c72;
-149 color:white;
-150 font-size:16px;
-151 cursor:pointer;
-152 }
-153
-154 footer button:hover{
-155 background:#16315c;
-156 }
-157
-158 /* LOWVISION */
-159 body.lowvision{
-160 background:white !important;
-161 color:black !important;
-162 font-size:22px;
-163 line-height:2;
-164 }
-165
-166 body.lowvision .wrapper{
-167 background:white;
-168 }
-169
-170 body.lowvision header{
-171 background:black;
-172 color:white;
-173 }
-174
-175 body.lowvision nav{
-176 background:white;
-177 border-right:3px solid black;
-178 }
-179
-180 body.lowvision nav a{
-181 color:black;
-182 font-size:22px;
-183 }
-184
-185 body.lowvision nav a:hover{
-186 background:black;
-187 color:white;
-188 }
-189
-190 body.lowvision h1{
-191 color:black;
-192 border-bottom:3px solid black;
-193 padding-bottom:10px;
-194 }
-195
-196 body.lowvision .info p{
-197 font-size:24px;
-198 }
-199
-200 body.lowvision img{
-201 filter:grayscale(100%);
-202 }
-203
-204 body.lowvision footer{
-205 background:white;
-206 border-top:3px solid black;
-207 }
-208
-209 body.lowvision footer button{
-210 background:black;
-211 color:white;
-212 }
-213
-214 /* MOBILE */
-215 @media(max-width:900px){
-216
-217 .main{
-218 flex-direction:column;
-219 }
-220
-221 nav{
-222 width:100%;
-223 display:flex;
-224 flex-wrap:wrap;
-225 justify-content:center;
-226 }
-227
-228 nav a{
-229 margin:5px;
-230 }
-231
-232 section{
-233 padding:20px;
-234 }
-235
-236 .header-text p:last-child{
-237 font-size:22px;
-238 }
-239
-240 }
-241 </style>
-242 </head>
-243
-244 <body>
-245
-246 <div class="wrapper">
-247
-248 <header>
-249 <div class="header-box">
-250
-251 <img src="pic/90kirov.jpg" alt="90 лет Кировская область">
-252
-253 <div class="header-text">
-254 <p>Муниципальное бюджетное учреждение дополнительного образования</p>
-255 <p>«Спортивная школа №2» города Кирова</p>
-256 </div>
-257
-258 </div>
-259 </header>
-260
-261 <div class="main">
-262
-263 <nav>
-264 <a href="index.html">Сведения</a>
-265 <a href="news.html">Новости</a>
-266 <a href="sost.html">Состав</a>
-267 <a href="doc.html">Документы</a>
-268 <a href="obr.html">Виды спорта</a>
-269 <a href="osn.html">Оснащенность</a>
-270 <a href="std.html">Стенд</a>
-271 <a href="ant.html">Антикоррупционная политика</a>
-272 <a href="vak.html">Гражданам</a>
-273 <a href="summer-camp.html">Летний лагерь 2026</a>
-274 <a href="politikapersdan.html">Политика персональных данных</a>
-275 </nav>
-276
-277 <section>
-278
-279 <h1>Основные сведения</h1>
-280
-281 <div class="info">
-282
-283 <p><strong>Дата создания:</strong> 16 ноября 1961 года.</p>
-284
-285 <p><strong>Учредитель:</strong> Муниципальное образование «Город Киров».
-286 Функции и полномочия осуществляет администрация города Кирова.
-287 Функции собственника имущества осуществляет управление по делам муниципальной собственности города Кирова.
-288 Формирование муниципального задания и финансового обеспечения осуществляет управление по делам молодежи, физической культуре и спорту администрации города Кирова.289
-290 <p><strong>Адрес:</strong> г. Киров, ул. Октябрьский проспект, 31.</p>
-291
-292 <p><strong>График работы администрации:</strong> с 8:00 до 17:00. Работа тренеров согласно расписанию занятий.</p>
-293
-294 <p><strong>E-mail:</strong> dyssh2@mail.ru; axrdyssh2@mail.ru</p>
-295
-296 <div class="contacts">
-297 <p><strong>Контактные телефоны:</strong></p>
-298 <p>Директор: (8332) 226-469</p>
-299 <p>Вахта: (8332) 228-469</p>
-300 <p>Спортивная часть: (8332) 227-470</p>
-301 <p>Хозяйственная часть: (8332) 227-469</p>
-302 </div>
-303
-304 </div>
-305
-306 <div class="social">
-307 <a href="https://vk.com/club161553232" target="_blank">
-308 <img src="pic/vk1.png" alt="Мы ВКонтакте">
-309 </a>
-310 </div>
-311
-312 <a href="https://43.pfdo.ru/app/navigator?organization_id=27715&organization_name=МБУ СШ № 2" target="_blank">
-313 <img src="https://pfdo.ru/img/logo.38159667.png" style="max-width:420px;width:100%;" alt="ПФДО">
-314 </a>
-315
-316 <h1 style="margin-top:40px;">Спортивная школа №2 на карте</h1>
-317
-318 <div class="map">
-319 <script async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A8d944f0a2f3516647b9cb649de25ae608f9d4a53e65f00c311967ae9e4d8ca6e&width320 </div>
-321
-322 </section>
-323 </div>
-324
-325 <footer>
-326 © МБУ ДО СШ №2 города Кирова<br>
-327
-328 <button onclick="toggleVision()" id="visionBtn">
-329 Версия для слабовидящих
-330 </button>
-331
-332 </footer>
-333
-334 </div>
-335
-336 <script>
-337 function toggleVision(){
-338 document.body.classList.toggle("lowvision");
-339
-340 let btn=document.getElementById("visionBtn");
-341
-342 if(document.body.classList.contains("lowvision")){
-343 btn.innerText="Обычная версия";
-344 localStorage.setItem("vision","on");
-345 }else{
-346 btn.innerText="Версия для слабовидящих";
-347 localStorage.setItem("vision","off");
-348 }
-349 }
-350
-351 if(localStorage.getItem("vision")==="on"){
-352 document.body.classList.add("lowvision");
-353 document.getElementById("visionBtn").innerText="Обычная версия";
-354 }
-355 </script>
-356
-357 </body>
-358 </html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>МБУ ДО СШ №2 города Кирова</title>
+<link rel="icon" href="pic/Icon.ico">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+ }
+
+body{
+font-family: Arial, sans-serif;
+background:url("pic/ff1.jpg") center/cover fixed;
+ color:#222;
+line-height:1.6;
+ }
+
+ .wrapper{
+ max-width:1300px;
+ margin:auto;
+ background:rgba(255,255,255,0.95);
+ min-height:100vh;
+ display:flex;
+ flex-direction:column;
+ }
+
+ /* HEADER */
+ header{
+ background:linear-gradient(90deg,#1e3c72,#2a5298);
+ color:white;
+ padding:20px;
+ }
+
+ .header-box{
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ gap:25px;
+ flex-wrap:wrap;
+ text-align:center;
+ }
+
+ .header-box img{
+ max-width:240px;
+ width:100%;
+ height:auto;
+ border-radius:8px;
+ }
+
+ .header-text p:first-child{
+ font-size:18px;
+ }
+
+ .header-text p:last-child{
+ font-size:28px;
+ font-weight:bold;
+ }
+
+ /* MAIN */
+ .main{
+ display:flex;
+ flex:1;
+ }
+
+ /* MENU */
+ nav{
+ width:260px;
+ background:#f2f5fa;
+ padding:20px;
+ border-right:1px solid #ddd;
+ }
+
+nav a{
+display:block;
+padding:12px;
+ margin-bottom:8px;
+ text-decoration:none;
+color:#1e3c72;
+ border-radius:6px;
+ transition:0.2s;
+ font-weight:bold;
+ }
+
+ nav a:hover{
+ background:#1e3c72;
+ color:white;
+ }
+
+ /* CONTENT */
+ section{
+ flex:1;
+ padding:35px;
+ }
+
+ h1{
+ font-size:32px;
+ margin-bottom:25px;
+ color:#1e3c72;
+}
+
+ .info p{
+ margin-bottom:14px;
+ font-size:17px;
+ }
+
+ .contacts{
+ margin-top:15px;
+ padding-left:20px;
+ }
+
+ .contacts p{
+ margin-bottom:8px;
+ }
+
+.social{
+ margin:30px 0;
+ }
+
+ .social img{
+ height:50px;
+ }
+
+ .map{
+ margin-top:30px;
+ overflow:hidden;
+ border-radius:10px;
+ box-shadow:0 8px 20px rgba(0,0,0,0.15);
+ }
+
+ /* FOOTER */
+ footer{
+ background:#f2f5fa;
+ text-align:center;
+ padding:25px;
+ font-size:15px;
+}
+
+ footer button{
+ margin-top:15px;
+padding:12px 20px;
+ border:none;
+border-radius:6px;
+ background:#1e3c72;
+ color:white;
+ font-size:16px;
+ cursor:pointer;
+ }
+
+ footer button:hover{
+ background:#16315c;
+ }
+
+ /* LOWVISION */
+ body.lowvision{
+ background:white !important;
+ color:black !important;
+font-size:22px;
+line-height:2;
+ }
+
+ body.lowvision .wrapper{
+ background:white;
+ }
+
+ body.lowvision header{
+ background:black;
+ color:white;
+ }
+
+ body.lowvision nav{
+ background:white;
+ border-right:3px solid black;
+ }
+
+ body.lowvision nav a{
+ color:black;
+ font-size:22px;
+}
+
+ body.lowvision nav a:hover{
+ background:black;
+ color:white;
+}
+
+ body.lowvision h1{
+ color:black;
+ border-bottom:3px solid black;
+ padding-bottom:10px;
+ }
+
+body.lowvision .info p{
+ font-size:24px;
+}
+
+ body.lowvision img{
+ filter:grayscale(100%);
+ }
+
+ body.lowvision footer{
+ background:white;
+ border-top:3px solid black;
+ }
+
+ body.lowvision footer button{
+ background:black;
+ color:white;
+ }
+
+ /* MOBILE */
+ @media(max-width:900px){
+
+ .main{
+ flex-direction:column;
+ }
+
+ nav{
+ width:100%;
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+ nav a{
+ margin:5px;
+ }
+
+ section{
+ padding:20px;
+ }
+
+ .header-text p:last-child{
+ font-size:22px;
+ }
+
+ }
+ </style>
+ </head>
+
+ <body>
+
+ <div class="wrapper">
+
+ <header>
+ <div class="header-box">
+
+ <img src="pic/90kirov.jpg" alt="90 лет Кировская область">
+
+ <div class="header-text">
+ <p>Муниципальное бюджетное учреждение дополнительного образования</p>
+ <p>«Спортивная школа №2» города Кирова</p>
+ </div>
+
+</div>
+ </header>
+
+ <div class="main">
+
+<nav>
+ <a href="index.html">Сведения</a>
+ <a href="news.html">Новости</a>
+ <a href="sost.html">Состав</a>
+ <a href="doc.html">Документы</a>
+ <a href="obr.html">Виды спорта</a>
+ <a href="osn.html">Оснащенность</a>
+ <a href="std.html">Стенд</a>
+ <a href="ant.html">Антикоррупционная политика</a>
+ <a href="vak.html">Гражданам</a>
+ <a href="summer-camp.html">Летний лагерь 2026</a>
+ <a href="politikapersdan.html">Политика персональных данных</a>
+ </nav>
+
+ <section>
+
+ <h1>Основные сведения</h1>
+
+ <div class="info">
+
+ <p><strong>Дата создания:</strong> 16 ноября 1961 года.</p>
+
+ <p><strong>Учредитель:</strong> Муниципальное образование «Город Киров».
+ Функции и полномочия осуществляет администрация города Кирова.
+ Функции собственника имущества осуществляет управление по делам муниципальной собственности города Кирова.
+ Формирование муниципального задания и финансового обеспечения осуществляет управление по делам молодежи, физической культуре и спорту администрации города Кирова.289
+ <p><strong>Адрес:</strong> г. Киров, ул. Октябрьский проспект, 31.</p>
+
+ <p><strong>График работы администрации:</strong> с 8:00 до 17:00. Работа тренеров согласно расписанию занятий.</p>
+
+<p><strong>E-mail:</strong> dyssh2@mail.ru; axrdyssh2@mail.ru</p>
+
+<div class="contacts">
+<p><strong>Контактные телефоны:</strong></p>
+<p>Директор: (8332) 226-469</p>
+ <p>Вахта: (8332) 228-469</p>
+ <p>Спортивная часть: (8332) 227-470</p>
+ <p>Хозяйственная часть: (8332) 227-469</p>
+ </div>
+
+</div>
+
+ <div class="social">
+ <a href="https://vk.com/club161553232" target="_blank">
+ <img src="pic/vk1.png" alt="Мы ВКонтакте">
+</a>
+</div>
+
+ <a href="https://43.pfdo.ru/app/navigator?organization_id=27715&organization_name=МБУ СШ № 2" target="_blank">
+ <img src="https://pfdo.ru/img/logo.38159667.png" style="max-width:420px;width:100%;" alt="ПФДО">
+ </a>
+
+<h1 style="margin-top:40px;">Спортивная школа №2 на карте</h1>
+
+ <div class="map">
+ <script async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A8d944f0a2f3516647b9cb649de25ae608f9d4a53e65f00c311967ae9e4d8ca6e&width320 </div>
+
+ </section>
+</div>
+
+ <footer>
+ © МБУ ДО СШ №2 города Кирова<br>
+
+ <button onclick="toggleVision()" id="visionBtn">
+Версия для слабовидящих
+</button>
+
+</footer>
+
+</div>
+
+ <script>
+ function toggleVision(){
+ document.body.classList.toggle("lowvision");
+
+let btn=document.getElementById("visionBtn");
+
+ if(document.body.classList.contains("lowvision")){
+btn.innerText="Обычная версия";
+ localStorage.setItem("vision","on");
+ }else{
+ btn.innerText="Версия для слабовидящих";
+localStorage.setItem("vision","off");
+ }
+ }
+
+ if(localStorage.getItem("vision")==="on"){
+ document.body.classList.add("lowvision");
+ document.getElementById("visionBtn").innerText="Обычная версия";
+ }
+</script>
+
+</body>
+</html>
 
