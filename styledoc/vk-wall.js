@@ -19,7 +19,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         let renderedWidth = 0;
         const renderWidget = () => {
-            const width = Math.min(Math.floor(container.clientWidth), 700);
+            const width = Math.floor(container.clientWidth);
             if (!width || width === renderedWidth) return;
 
             renderedWidth = width;
