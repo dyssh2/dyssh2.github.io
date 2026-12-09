@@ -129,6 +129,27 @@ h1{
     border-radius: 30px;
 }
 
+.vk-wall{
+    max-width:700px;
+    margin:20px 0 30px;
+    padding:16px;
+    overflow:hidden;
+    border-radius:10px;
+    background:white;
+    box-shadow:0 8px 20px rgba(0,0,0,0.12);
+}
+
+.vk-wall h2{
+    margin-bottom:14px;
+    color:#1e3c72;
+    font-size:24px;
+}
+
+#vk_groups{
+    width:100%;
+    min-height:200px;
+}
+
 .map{
     margin-top:30px;
     overflow:hidden;
@@ -316,6 +337,13 @@ section{
 </a>
 </div>
 
+<div class="vk-wall">
+<h2>Новости группы ВКонтакте</h2>
+<div id="vk_groups" data-group-id="161553232">
+<p>Загрузка стены… <a href="https://vk.ru/club161553232">Открыть группу ВКонтакте</a></p>
+</div>
+</div>
+
 <h1 style="margin-top:40px;">Спортивная школа №2 на карте</h1>
 
 <div class="map">
@@ -331,6 +359,8 @@ section{
 
 </div>
 
+
+<script src="styledoc/vk-wall.js" defer></script>
 
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
