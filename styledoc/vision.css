@@ -1,0 +1,32 @@
+.vision-toggle {
+    flex: 0 0 auto;
+    margin-left: auto;
+    padding: 11px 15px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 6px;
+    color: #1e3c72;
+    background: #fff;
+    font: 700 14px Arial, sans-serif;
+    cursor: pointer;
+}
+
+.vision-toggle:hover {
+    background: #eaf3ff;
+}
+
+.vision-toggle:focus-visible {
+    outline: 3px solid #ffd966;
+    outline-offset: 3px;
+}
+
+body.lowvision .vision-toggle {
+    border: 2px solid #fff;
+    color: #fff;
+    background: #000;
+}
+
+@media (max-width: 900px) {
+    .vision-toggle {
+        margin: 12px auto 0;
+    }
+}

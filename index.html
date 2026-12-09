@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>МБУ ДО СШ №2 города Кирова</title>
 <link rel="icon" href="pic/Icon.ico">
+<link rel="stylesheet" href="styledoc/vision.css">
+<script src="styledoc/vision.js" defer></script>
 
 <style>
 *{
@@ -255,6 +257,8 @@ section{
 <p>«Спортивная школа №2» города Кирова</p>
 </div>
 
+<button type="button" class="vision-toggle" aria-pressed="false">Версия для слабовидящих</button>
+
 </div>
 </header>
 
@@ -325,35 +329,9 @@ section{
 
 <footer>
 © МБУ ДО СШ №2 города Кирова<br>
-
-<button onclick="toggleVision()" id="visionBtn">
-Версия для слабовидящих
-</button>
-
 </footer>
 
 </div>
-
-<script>
-function toggleVision(){
-    document.body.classList.toggle("lowvision");
-
-    let btn=document.getElementById("visionBtn");
-
-    if(document.body.classList.contains("lowvision")){
-        btn.innerText="Обычная версия";
-        localStorage.setItem("vision","on");
-    }else{
-        btn.innerText="Версия для слабовидящих";
-        localStorage.setItem("vision","off");
-    }
-}
-
-if(localStorage.getItem("vision")==="on"){
-    document.body.classList.add("lowvision");
-    document.getElementById("visionBtn").innerText="Обычная версия";
-}
-</script>
 
 </body>
 </html>

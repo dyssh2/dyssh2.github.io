@@ -1,0 +1,348 @@
+html,
+body {
+    min-height: 100%;
+}
+
+html body {
+    margin: 0;
+    color: #222;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: url("../pic/ff1.jpg") center / cover fixed;
+}
+
+html body > table {
+    display: block;
+    width: 100% !important;
+    max-width: 1300px;
+    min-height: 100vh;
+    height: auto !important;
+    margin: 0 auto;
+    border-spacing: 0;
+    background: rgba(255, 255, 255, 0.95);
+}
+
+html body > table > tbody {
+    display: block;
+    min-height: 100vh;
+}
+
+html body > table > tbody > tr:first-child {
+    display: block;
+    height: auto !important;
+}
+
+html body > table > tbody > tr:first-child > td {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: auto !important;
+    padding: 20px;
+    color: #fff;
+    background: linear-gradient(90deg, #1e3c72, #2a5298);
+}
+
+html body p.top {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    min-height: 110px;
+    margin: 0;
+    color: #fff;
+    text-align: center;
+}
+
+html body p.top::before {
+    content: "";
+    flex: 0 0 170px;
+    height: 85px;
+    border-radius: 8px;
+    background: url("../pic/90kirov.jpg") center / contain no-repeat;
+}
+
+html body > table > tbody > tr:nth-of-type(2) {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    align-items: stretch;
+}
+
+html body > table > tbody > tr:nth-of-type(2) > td {
+    min-width: 0;
+    border: 0;
+    vertical-align: top;
+}
+
+html body > table > tbody > tr:nth-of-type(2) > td:not(.menu):not(.main) {
+    display: none;
+}
+
+html body > table > tbody > tr:nth-of-type(2) > td.menu {
+    grid-column: 1;
+    grid-row: 1;
+    width: auto !important;
+    height: auto !important;
+    padding: 20px;
+    border-right: 1px solid #dfe5ee;
+    background: #f2f5fa !important;
+}
+
+html body td.menu > table,
+html body td.menu table table {
+    width: 100%;
+    height: auto !important;
+    border-spacing: 0;
+}
+
+html body td.menu > table > tbody > tr:first-child > td,
+html body td.menu table table td {
+    height: auto !important;
+    padding: 0 !important;
+    text-align: left !important;
+    background: transparent !important;
+}
+
+html body td.menu > table > tbody > tr:nth-child(2) {
+    display: none;
+}
+
+html body td.menu table table,
+html body td.menu table table tbody,
+html body td.menu table table tbody tr,
+html body td.menu table table td {
+    display: block;
+}
+
+html body td.menu table table a {
+    display: block;
+    margin: 0 0 8px;
+    padding: 11px 12px;
+    border-radius: 6px;
+    color: #1e3c72 !important;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+html body td.menu table table a:hover,
+html body td.menu table table a.active {
+    color: #fff !important;
+    background: #1e3c72;
+}
+
+html body td.menu td.styl {
+    height: auto !important;
+    padding: 14px 0 0 !important;
+    text-align: left !important;
+    background: transparent !important;
+}
+
+html body td.menu td.styl a {
+    color: #1e3c72;
+}
+
+html body > table > tbody > tr:nth-of-type(2) > td.main {
+    grid-column: 2;
+    grid-row: 1;
+    width: auto !important;
+    height: auto !important;
+    min-width: 0;
+    padding: 32px;
+    background: rgba(255, 255, 255, 0.94) !important;
+}
+
+html body td.main > table {
+    width: 100%;
+    height: auto !important;
+    border-spacing: 0;
+}
+
+html body td.main p.s1 {
+    margin: 0 0 22px;
+    padding: 8px 0 8px 12px;
+    border-left: 4px solid #2a5298;
+    border-radius: 4px;
+    color: #1e3c72;
+    text-align: left !important;
+    background: linear-gradient(90deg, #f2f5fa, transparent);
+}
+
+html body td.main p.s2 {
+    margin: 22px 0 12px;
+    color: #1e3c72;
+    text-align: left !important;
+}
+
+html body td.main p.s3 {
+    margin: 0 0 14px;
+    color: #333;
+    line-height: 1.65;
+}
+
+html body td.main a:link,
+html body td.main a:visited {
+    color: #1e3c72;
+}
+
+html body td.main a:hover {
+    color: #2a5298;
+}
+
+html body td.main img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    float: none;
+}
+
+html body td.main hr {
+    width: auto !important;
+    max-width: 100%;
+}
+
+html body td.main table[border] {
+    border-collapse: collapse;
+    border-color: #d6e0f0;
+    background: #fff;
+}
+
+html body td.main table[border] th,
+html body td.main table[border] td {
+    padding: 9px 11px;
+    border: 1px solid #d6e0f0;
+}
+
+html body td.main table[border] th {
+    color: #fff;
+    background: #1e3c72;
+}
+
+html body.lowvision {
+    color: #000;
+    background: #fff !important;
+}
+
+html body.lowvision > table {
+    color: #000;
+    background: #fff;
+}
+
+html body.lowvision > table > tbody > tr:first-child > td {
+    color: #fff;
+    background: #000 !important;
+}
+
+html body.lowvision > table > tbody > tr:nth-of-type(2) > td.menu {
+    border-color: #000;
+    background: #fff !important;
+}
+
+html body.lowvision > table > tbody > tr:nth-of-type(2) > td.main {
+    color: #000;
+    background: #fff !important;
+}
+
+html body.lowvision td.menu table table a,
+html body.lowvision td.menu td.styl a,
+html body.lowvision td.main a:link,
+html body.lowvision td.main a:visited {
+    color: #000 !important;
+}
+
+html body.lowvision td.main p.s1,
+html body.lowvision td.main p.s2,
+html body.lowvision td.main p.s3 {
+    color: #000;
+}
+
+html body.lowvision td.main p.s1 {
+    border-color: #000;
+    background: #fff;
+}
+
+html body.lowvision td.main table[border] th {
+    color: #fff;
+    background: #000;
+}
+
+html body.lowvision td.main table[border] th,
+html body.lowvision td.main table[border] td {
+    border-color: #000;
+}
+
+html body.lowvision td.menu table table a,
+html body.lowvision td.main p.s1,
+html body.lowvision td.main p.s2,
+html body.lowvision td.main p.s3,
+html body.lowvision td.main table td,
+html body.lowvision td.main table th {
+    font-size: 22px !important;
+}
+
+html body.lowvision img {
+    filter: grayscale(100%);
+}
+
+@media (max-width: 900px) {
+    html body > table > tbody > tr:nth-of-type(2) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    html body > table > tbody > tr:nth-of-type(2) > td.menu {
+        grid-column: 1;
+        grid-row: 1;
+        padding: 14px;
+        border-right: 0;
+        border-bottom: 1px solid #dfe5ee;
+    }
+
+    html body td.menu table table {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+        gap: 6px;
+    }
+
+    html body td.menu table table tbody {
+        display: contents;
+    }
+
+    html body td.menu table table a {
+        height: 100%;
+        margin: 0;
+    }
+
+    html body td.main img {
+        position: static !important;
+    }
+
+    html body > table > tbody > tr:nth-of-type(2) > td.main {
+        grid-column: 1;
+        grid-row: 2;
+        padding: 22px;
+    }
+
+    html body > table > tbody > tr:first-child > td {
+        flex-direction: column;
+    }
+
+    html body p.top {
+        flex: 0 1 auto;
+    }
+
+    html body p.top {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    html body p.top::before {
+        flex-basis: 65px;
+        width: 150px;
+    }
+}
+
+@media (max-width: 550px) {
+    html body > table > tbody > tr:nth-of-type(2) > td.main {
+        padding: 16px;
+    }
+}
