@@ -17,9 +17,13 @@ document.addEventListener("DOMContentLoaded", () => {
             return;
         }
 
+        const wall = container.parentElement;
         let renderedWidth = 0;
         const renderWidget = () => {
-            const width = Math.floor(container.clientWidth);
+            const wallStyle = window.getComputedStyle(wall);
+            const horizontalPadding =
+                parseFloat(wallStyle.paddingLeft) + parseFloat(wallStyle.paddingRight);
+            const width = Math.floor(wall.clientWidth - horizontalPadding);
             if (!width || width === renderedWidth) return;
 
             renderedWidth = width;
@@ -34,7 +38,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         renderWidget();
         if ("ResizeObserver" in window) {
-            new ResizeObserver(renderWidget).observe(container);
+            new ResizeObserver(renderWidget).observe(wall);
         } else {
             window.addEventListener("resize", renderWidget);
         }
